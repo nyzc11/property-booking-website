@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Check Booking Details</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+</head>
+<body>
+  <div class="container mt-5">
+    <h1 class="text-center mb-4">Check Your Booking</h1>
+
+    <!-- Booking ID Form -->
+    <form id="checkBookingForm" class="mb-4 text-center">
+      <input type="text" id="bookingId" class="form-control d-inline-block w-50" placeholder="Enter Booking ID" required>
+      <button type="submit" class="btn btn-primary ml-2">Check Booking</button>
+    </form>
+
+    <!-- Booking Details Display -->
+    <div id="bookingDetails" class="mt-4"></div>
+
+    <!-- Navigation Buttons -->
+    <div class="text-center mt-4">
+      <a href="index.html" class="btn btn-secondary mr-2">Return to Homepage</a>
+      <a href="booking.html" class="btn btn-secondary">Make Another Booking</a>
+    </div>
+  </div>
+
+  <script src="bookingDetails.js"></script>
+</body>
+</html>
